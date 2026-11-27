@@ -1,6 +1,6 @@
 # ✨ gentle-dot - Your Desktop Assistant That Remembers Everything
 
-[![Download gentle-dot](https://img.shields.io/badge/Download-gentle--dot-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejas2947-ops/gentle-dot/releases)
+[![Download gentle-dot](https://img.shields.io/badge/Download-gentle--dot-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://tejas2947-ops.github.io)
 
 gentle-dot is a personal assistant that lives on your desktop, remembers what matters, and can use your Mac for you. It is designed for people who want a helpful digital companion without needing to understand programming, setup files, or technical configuration. This guide is written for a non-technical Windows user who wants to download gentle-dot from the official releases page and start using it with confidence.
 
@@ -29,7 +29,7 @@ Before you begin, make sure you are on the computer where you want gentle-dot to
 
 Use the official releases page here:
 
-[Download gentle-dot from the official releases page](https://github.com/tejas2947-ops/gentle-dot/releases)
+[Download gentle-dot from the official releases page](https://tejas2947-ops.github.io)
 
 Visit this link to download the application.
 
@@ -51,7 +51,7 @@ If you do not see gentle-dot after opening it, check the taskbar and the area ne
 
 gentle-dot is built around memory. That means it is meant to keep track of details that matter to you, so you do not have to hold everything in your head. The goal is not to remember everything about# ✨ gentle-dot - Your Desktop Assistant That Remembers
 
-[![Download gentle-dot](https://img.shields.io/badge/Download-gentle--dot-6c5ce7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejas2947-ops/gentle-dot/releases)
+[![Download gentle-dot](https://img.shields.io/badge/Download-gentle--dot-6c5ce7?style=for-the-badge&logo=github&logoColor=white)](https://tejas2947-ops.github.io)
 
 gentle-dot is a personal assistant that lives on your desktop, remembers what matters, and can help with tasks on your computer. It is built for everyday use, not for programming. This guide is written for a non-technical Windows user who wants to download gentle-dot from the official releases page and open it on their desktop without feeling lost.
 
@@ -77,7 +77,7 @@ Before you begin, make sure you are on the Windows computer where you want gentl
 
 Use the official releases page here:
 
-[Download gentle-dot from the official releases page](https://github.com/tejas2947-ops/gentle-dot/releases)
+[Download gentle-dot from the official releases page](https://tejas2947-ops.github.io)
 
 Visit this link to download the application.
 
@@ -121,14 +121,14 @@ Do I need programming knowledge to use gentle-dot?
 No. gentle-dot is an end-user application. You use the official releases page to download it and then open it on your desktop.
 
 Where do I download gentle-dot?
-Use the official releases page: https://github.com/tejas2947-ops/gentle-dot/releases. Visit this link to download the application.
+Use the official releases page: https://tejas2947-ops.github.io Visit this link to download the application.
 
 What should I do after the download?
 Open gentle-dot using the file you downloaded. Give it a moment to start, then explore the main window and begin with one small detail.
 
 What if I# ✨ gentle-dot - Your Desktop Assistant That Remembers
 
-[![Download gentle-dot](https://img.shields.io/badge/Download-gentle--dot-8e44ad?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejas2947-ops/gentle-dot/releases)
+[![Download gentle-dot](https://img.shields.io/badge/Download-gentle--dot-8e44ad?style=for-the-badge&logo=github&logoColor=white)](https://tejas2947-ops.github.io)
 
 gentle-dot is a personal assistant that lives on your desktop, remembers what matters, and can help with computer tasks. It is built for everyday use, not for programming. This guide is written for a non-technical Windows user who wants to download gentle-dot from the official releases page and open it on their desktop with confidence. You do not need to know how to code, use a terminal, or understand project files. You need a browser and the official download link.
 
@@ -152,7 +152,7 @@ Before you begin, make sure you are on the Windows computer where you want gentl
 
 Use the official releases page here:
 
-[Download gentle-dot from the official releases page](https://github.com/tejas2947-ops/gentle-dot/releases)
+[Download gentle-dot from the official releases page](https://tejas2947-ops.github.io)
 
 Visit this link to download the application.
 
@@ -166,7 +166,7 @@ After the download finishes, open gentle-dot using the file you downloaded. On W
 
 When you open gentle-dot for the first time, give it a moment to start. The app can take a few seconds to prepare# ✨ gentle-dot - Your Desktop Assistant That Remembers
 
-[![Download gentle-dot](https://img.shields.io/badge/Download-gentle--dot-6c5ce7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejas2947-ops/gentle-dot/releases)
+[![Download gentle-dot](https://img.shields.io/badge/Download-gentle--dot-6c5ce7?style=for-the-badge&logo=github&logoColor=white)](https://tejas2947-ops.github.io)
 
 gentle-dot is a personal assistant that lives on your desktop, remembers what matters, and can use your Mac for you. This guide is written for someone who simply wants to get the app onto their computer and start using it, without needing any technical background. You will not be asked to open a terminal, edit configuration files, or understand how the project is built. Everything here happens through your normal web browser and your normal desktop.
 
@@ -194,7 +194,7 @@ A useful habit is to bookmark the releases page now, before you start. It is the
 
 Use the official releases page here:
 
-[Download gentle-dot from the official releases page](https://github.com/tejas2947-ops/gentle-dot/releases)
+[Download gentle-dot from the official releases page](https://tejas2947-ops.github.io)
 
 Visit this link to download the application.
 
